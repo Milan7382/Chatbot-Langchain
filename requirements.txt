@@ -1,0 +1,15 @@
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community
+langchain-openai
+langchain-text-splitters
+chromadb
+faiss-cpu
+beautifulsoup4
+python-dotenv
+ipykernel
+langchain-classic
+langchain_groq
+fastapi
+uvicorn
+langserve
